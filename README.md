@@ -2,10 +2,10 @@
 
 ## Student and Project Information
 
-- Student name:
-- GitHub username:
-- Project title:
-- Application purpose:
+- Student name:Shanita Adams
+- GitHub username:ShanitaAdams4065
+- Project title:School Nutrition Task Manager
+- Application purpose:To provide a simple, text-based Python tool that helps school nutrition employees—such as support staff and business analysts—organize recurring daily, weekly, and monthly tasks with due dates, track completion status, and save progress to a CSV file between sessions.
 
 ## How to Run the Application
 
